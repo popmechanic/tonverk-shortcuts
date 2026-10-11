@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tonverk-v2';
+const CACHE_NAME = 'tonverk-v3';
 
 const PRECACHE_URLS = [
   '/',

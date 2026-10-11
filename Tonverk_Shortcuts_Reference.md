@@ -1,6 +1,6 @@
 # Elektron Tonverk — Complete Shortcuts & Key Combinations Reference
 
-*Extracted from the Tonverk User Manual, OS 1.3.3 (May 7, 2026)*
+*Extracted from the Tonverk User Manual, OS 1.4.1 (Sept 23, 2026). Items marked **(NEW 1.4)** were added in OS 1.4.*
 
 ---
 
@@ -29,6 +29,14 @@
 | **[FUNC] + [RECORD]** | Copy the active pattern |
 | **[FUNC] + [STOP]** | Paste the copied pattern to the active pattern |
 | **[FUNC] + [PLAY]** | Clear the active pattern |
+
+### Pattern Slots — after pressing [PTN] (pattern selection view)
+
+| Shortcut | Function |
+|----------|----------|
+| **[TRIG] + [RECORD]** | Copy that pattern without leaving the current one *(NEW 1.4)* |
+| **[TRIG] + [STOP]** | Paste the copied pattern to that slot (repeat for several slots) *(NEW 1.4)* |
+| **[TRIG] + [PLAY]** | Clear that non-active pattern *(NEW 1.4)* |
 
 ### Preset
 
@@ -121,6 +129,7 @@
 | **[FUNC] + [SETTINGS]** | Save the active project |
 | **[FUNC] + [KEYBOARD D#]** | Temporarily memorize (save) the active pattern |
 | **[FUNC] + [KEYBOARD C#]** | Recall (reload) the active pattern from its temporarily saved state |
+| **[PARAMETER PAGE] + [NO]** | Recall (reload) that parameter page from its last memorized state *(NEW 1.4)* |
 
 ---
 
@@ -157,6 +166,18 @@
 
 ---
 
+## PRESET BROWSER
+
+| Shortcut | Function |
+|----------|----------|
+| **[PRESET]** | Open LOAD PRESET; [LEFT]/[RIGHT] picks a category, [YES] loads to the active track |
+| **[LEFT]** (in LOAD PRESET or MANAGE) | Open the SORTING menu to filter by category, tags, or text search *(NEW 1.4)* |
+| **[FUNC] + [NO]** (in SEARCH) | Clear the search text *(NEW 1.4)* |
+| **[NO]** or **[RIGHT]** (in SORTING) | Exit the SORTING menu *(NEW 1.4)* |
+| **[RIGHT]** (in MANAGE) | Open the PRESET OPERATIONS menu (edit tags, delete) |
+
+---
+
 ## SEQUENCER SETTINGS
 
 | Shortcut | Function |
@@ -186,6 +207,8 @@
 | **[STOP] + [STOP]** (quick double-press) | Stop playback with a short fade out of all tracks and send effects |
 | **Hold [PAGE] + [LEFT] / [RIGHT]** | Change sequencer page (in GRID RECORDING) |
 | **Hold [PAGE] + [TRIG]** | Jump to that page (in GRID RECORDING) |
+| **Hold [PAGE] + [DOWN], then [TRIG]** | Choose which pattern pages to loop on playback (in GRID RECORDING) |
+| **[PAGE] + [NO]** | Stop looping pages and resume playback of all pages |
 | **[PAGE]** | Select the active pattern page (if more than 16 steps) |
 | **[FUNC] + [TRIG]** (in GRID RECORDING) | Add a lock trig |
 
@@ -210,6 +233,8 @@
 |----------|----------|
 | **[PARAMETER PAGE] key + [PLAY]** | Reset all parameters on the selected parameter page to defaults |
 | **[PARAMETER PAGE] key + [YES]** | Randomize parameters on that parameter page |
+| **[PARAMETER PAGE] + [NO]** | Recall the parameter page to its last memorized state *(NEW 1.4)* |
+| **[FUNC] + [PLAY]** (on a mod macro page) | Clear the modulation macro page's settings (Key Tracking, Velocity Mod, Aftertouch, etc.) *(NEW 1.4)* |
 | ***DATA ENTRY* knob + [NO]** | Reset the individual parameter to its default value |
 | **Press and turn *DATA ENTRY* knob** | Adjust parameter in larger increments |
 | **Hold [FUNC] while turning *DATA ENTRY*** | Snap parameter values to musically relevant values (octaves, center, etc.) |
@@ -258,6 +283,7 @@
 | **[+] + [-]** | Reset the [KEYBOARD] transpose to 0 |
 | **[FUNC] + [+]** then use **[KEYBOARD]** | Transpose the current track's note trigs up/down to the selected key |
 | **[TRK] + [+] / [-]** | Transpose the current track up/down in semitones |
+| **[PTN] + [+] / [-]** | Transpose all note trigs on all audio tracks in the pattern up/down in semitones *(NEW 1.4)* |
 
 ---
 
@@ -315,6 +341,7 @@
 | Shortcut | Function |
 |----------|----------|
 | **[FUNC] + [SAMPLING]** | Open the Sample browser |
+| **[FUNC] + [SUBTRACKS]** | Open the Sample browser to load a sample to that subtrack |
 | **[YES]** or **[FUNC] + [RIGHT]** | Enter the highlighted directory |
 | **[NO]** or **[FUNC] + [LEFT]** | Exit a directory / go up one level |
 | **Hold [NO]** | Return to the top of the directory structure |
@@ -331,6 +358,7 @@
 | **[LEFT]** (in trim screen) | Toggle sample LOOP on/off |
 | **[UP]** (in trim screen) | Normalize the sample to 0 dB |
 | **[FUNC] + [NO]** (in trim screen) | Discard the sample |
+| **[SAMPLING] + [NO]** | Cancel an armed (threshold-triggered) recording |
 
 ---
 
@@ -393,4 +421,4 @@
 
 ---
 
-*This reference covers all documented key combinations from the official Tonverk User Manual (OS 1.3.3). For complete parameter descriptions and machine-specific details, consult the full manual.*
+*This reference covers all documented key combinations from the official Tonverk User Manual (OS 1.4.1). For complete parameter descriptions and machine-specific details, consult the full manual.*
