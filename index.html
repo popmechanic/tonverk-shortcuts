@@ -69,7 +69,6 @@
         samp {
             font-family: 'Elektron Pixel Font', monospace !important;
             font-style: normal;
-            font-size: 1.1em;
             color: #fff;
             vertical-align: baseline;
             position: relative;
@@ -100,7 +99,8 @@
         .nav-item { transition: color 0.15s ease; }
         .nav-item:hover, .nav-item.active { color: #fff; }
 
-        .section-group { transition: opacity 0.15s ease; }
+        .section-group { transition: opacity 0.15s ease; scroll-margin-top: 88px; }
+        .shortcut-category { scroll-margin-top: 96px; }
         .section-group.hidden-by-search { display: none; }
 
         .mobile-menu {
@@ -114,8 +114,8 @@
 
         .new-badge {
             font-family: 'Elektron Pixel Font', monospace;
-            font-size: 11px;
-            letter-spacing: 0.5px;
+            font-size: 12px;
+            letter-spacing: 0;
             color: #101010;
             background: #E5E5E5;
             border-radius: 2px;
@@ -135,17 +135,17 @@
 
     <!-- Sticky Header -->
     <header class="w-full px-6 py-4 flex justify-between items-center sticky top-0 z-50 bg-[#101010]/95 backdrop-blur-sm border-b border-white/5">
-        <a href="#top" class="text-sm font-semibold tracking-widest uppercase text-white">TONVERK.WORLD</a>
+        <a href="#top" class="shrink-0 mr-8 text-sm font-semibold tracking-widest uppercase text-white">TONVERK.WORLD</a>
 
         <!-- Desktop Nav -->
-        <nav class="hidden lg:flex items-center gap-6" id="desktop-nav">
-            <a href="#clipboard" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="clipboard">Clipboard</a>
-            <a href="#sequencer" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="sequencer">Sequencer</a>
-            <a href="#tracks" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="tracks">Tracks & Patterns</a>
-            <a href="#performance" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="performance">Performance</a>
-            <a href="#sound" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="sound">Sound Design</a>
-            <a href="#sampling" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="sampling">Sampling</a>
-            <a href="#system" class="nav-item text-sm font-medium tracking-wide text-gray-400" data-nav="system">System</a>
+        <nav class="hidden xl:flex items-center gap-6" id="desktop-nav">
+            <a href="#clipboard" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="clipboard">Clipboard</a>
+            <a href="#sequencer" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="sequencer">Sequencer</a>
+            <a href="#tracks" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="tracks">Tracks & Patterns</a>
+            <a href="#performance" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="performance">Performance</a>
+            <a href="#sound" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="sound">Sound Design</a>
+            <a href="#sampling" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="sampling">Sampling</a>
+            <a href="#system" class="nav-item whitespace-nowrap text-sm font-medium tracking-wide text-gray-400" data-nav="system">System</a>
 
             <!-- Search -->
             <div class="relative ml-2">
@@ -156,7 +156,7 @@
         </nav>
 
         <!-- Mobile hamburger -->
-        <button id="menu-toggle" class="lg:hidden text-white p-1" aria-label="Open menu">
+        <button id="menu-toggle" class="xl:hidden text-white p-1" aria-label="Open menu">
             <i class="ph ph-list text-2xl"></i>
         </button>
     </header>
