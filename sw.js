@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tonverk-v4';
+const CACHE_NAME = 'tonverk-v5';
 
 const PRECACHE_URLS = [
   '/',
@@ -32,6 +32,27 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
+
+  // Pages: network first so visitors always get the latest deploy,
+  // falling back to the cached copy when offline.
+  if (event.request.mode === 'navigate') {
+    const key = new URL(event.request.url).pathname;
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(key, clone));
+          }
+          return response;
+        })
+        .catch(() => caches.match(key).then((cached) => cached || caches.match('/')))
+    );
+    return;
+  }
+
+  // Static assets (font, icons): cache first.
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
