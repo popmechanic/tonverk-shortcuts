@@ -1,6 +1,6 @@
 # Elektron Tonverk — Complete Shortcuts & Key Combinations Reference
 
-*Extracted from the Tonverk User Manual, OS 1.4.1 (Sept 23, 2026). Items marked **(NEW 1.4)** were added in OS 1.4.*
+*Extracted from the Tonverk User Manual, OS 1.5.0 (Nov 25, 2026). Items marked **(NEW 1.5)** were added in OS 1.5; items marked **(NEW 1.4)** were added in OS 1.4.*
 
 ---
 
@@ -14,7 +14,7 @@
 | **[FUNC] + [STOP]** | Paste the copied track's sequence to the active track |
 | **[FUNC] + [PLAY]** | Clear the active track's sequence |
 
-### Trig — in GRID RECORDING and LIVE RECORDING mode
+### Trig — in GRID RECORDING mode
 
 | Shortcut | Function |
 |----------|----------|
@@ -91,7 +91,7 @@
 
 | Shortcut | Function |
 |----------|----------|
-| **[FUNC] + [NO]** | Undo paste/clear operations on patterns, track sequences, and sequencer pages |
+| **[FUNC] + [NO]** | Undo paste/clear operations on patterns, track sequences, sequencer pages, parameter pages, and track sounds |
 | **[FUNC] + [YES]** | Redo a previously performed Undo operation |
 
 ---
@@ -127,8 +127,8 @@
 | Shortcut | Function |
 |----------|----------|
 | **[FUNC] + [SETTINGS]** | Save the active project |
-| **[FUNC] + [KEYBOARD D#]** | Temporarily memorize (save) the active pattern |
-| **[FUNC] + [KEYBOARD C#]** | Recall (reload) the active pattern from its temporarily saved state |
+| **[FUNC] + [KEYBOARD D#1]** | Temporarily memorize (save) the active pattern; each pattern keeps its own snapshot |
+| **[FUNC] + [KEYBOARD C#1]** | Recall (reload) the active pattern from its temporarily saved state |
 | **[PARAMETER PAGE] + [NO]** | Recall (reload) that parameter page from its last memorized state *(NEW 1.4)* |
 
 ---
@@ -178,6 +178,20 @@
 
 ---
 
+## INSTRUMENT & FX EDITORS
+
+| Shortcut | Function |
+|----------|----------|
+| **[FUNC] + [SUBTRACKS]** | Open the Subtracks Instrument Editor for that subtrack *(NEW 1.5)* |
+| **[FUNC] + [DOWN]** (in Subtracks editor) | Add a velocity layer (inside a layer: add another sample) *(NEW 1.5)* |
+| **[FUNC] + [UP]** (in Subtracks editor) | Remove the selected velocity layer *(NEW 1.5)* |
+| **Hold [FUNC] + turn *DATA ENTRY* E–H** (in Trim/Loop editor) | Snap trim and loop points to zero crossings *(NEW 1.5)* |
+| **[FUNC] + [YES]** (in Trim/Loop editor) | Toggle FOLLOW KEY so the keyboard previews the whole instrument *(NEW 1.5)* |
+| **[NO] twice** (in Trim/Loop editor) | Exit the Trim/Loop editor *(NEW 1.5)* |
+| **[FUNC] + [LEFT] / [RIGHT]** (in Pulse Gate EDIT) | Rotate the gate pattern *(NEW 1.5)* |
+
+---
+
 ## SEQUENCER SETTINGS
 
 | Shortcut | Function |
@@ -187,9 +201,11 @@
 | **[FUNC] + [LEFT] / [RIGHT]** (in GRID RECORDING) | Move all trigs on the track a whole step left or right |
 | **[TRIG] (hold) + [LEFT] / [RIGHT]** (in GRID RECORDING) | Open the MICRO TIMING menu and set micro timing for that trig |
 | **[FUNC] + [KEYBOARD F#1]** | Toggle the metronome on/off |
-| **[FUNC] + [KEYBOARD G#]** | Open the QUANTIZE menu |
+| **[FUNC] + [KEYBOARD G#1]** | Open the QUANTIZE menu |
 | **[FUNC] + [KEYBOARD A#1]** | Open the SCALE menu |
 | **Hold [FUNC] + turn *DATA ENTRY* knob E** | Change pattern length in even steps of 16 |
+| **[UP] / [DOWN]** (in PAGE SETUP) | Change pattern length by 1 step *(NEW 1.5)* |
+| **[FUNC] + [UP] / [DOWN]** (in PAGE SETUP) | Change pattern length by 4 steps *(NEW 1.5)* |
 
 ---
 
@@ -211,6 +227,7 @@
 | **[PAGE] + [NO]** | Stop looping pages and resume playback of all pages |
 | **[PAGE]** | Select the active pattern page (if more than 16 steps) |
 | **[FUNC] + [TRIG]** (in GRID RECORDING) | Add a lock trig |
+| **[FUNC] + [TRIG]** (on a note trig) | Convert the note trig to a lock trig (NOTES + P-LOCKS lane mode) *(NEW 1.5)* |
 
 ---
 
@@ -260,7 +277,8 @@
 | **[SONG] + [TRIG 1–16]** | Select a song and enter SONG mode |
 | **[SONG] + [RIGHT]** | Open the SONG EDIT screen |
 | **[SONG] + [LEFT]** (in SONG mode) | Loop the currently playing row; press again to stop looping |
-| **[SONG] + [UP] / [DOWN]** (in SONG mode) | Select a specific song row to jump to and play next |
+| **[UP] / [DOWN]** (in SONG mode) | Select a specific song row *(NEW 1.5)* |
+| **[YES]** (in SONG mode) | Cue the selected row to play next *(NEW 1.5)* |
 | **[STOP] + [STOP]** (in SONG mode) | Move the playhead to the song's beginning |
 
 ### Song Edit Screen
@@ -269,7 +287,7 @@
 |----------|----------|
 | **[FUNC] + [RECORD]** | Copy the selected row |
 | **[FUNC] + [STOP]** | Paste a previously copied row to the selected row |
-| **[FUNC] + [PLAY]** | Reset the selected row's settings (default BPM, length, mute) |
+| **[FUNC] + [PLAY]** | Reset the selected row to the song's BPM, length, and mute states |
 | **[FUNC] + [DOWN]** | Add a new row below the selected row (copy of selected) |
 | **[FUNC] + [UP]** | Delete the selected row |
 
@@ -282,7 +300,7 @@
 | **[+] / [-]** | Transpose the [KEYBOARD] up/down in octaves |
 | **[+] + [-]** | Reset the [KEYBOARD] transpose to 0 |
 | **[FUNC] + [+]** then use **[KEYBOARD]** | Transpose the current track's note trigs up/down to the selected key |
-| **[TRK] + [+] / [-]** | Transpose the current track up/down in semitones |
+| **[TRK] + [+] / [-]** | Transpose the current track up/down in semitones (not on tracks with a Subtracks machine) |
 | **[PTN] + [+] / [-]** | Transpose all note trigs on all audio tracks in the pattern up/down in semitones *(NEW 1.4)* |
 
 ---
@@ -341,7 +359,6 @@
 | Shortcut | Function |
 |----------|----------|
 | **[FUNC] + [SAMPLING]** | Open the Sample browser |
-| **[FUNC] + [SUBTRACKS]** | Open the Sample browser to load a sample to that subtrack |
 | **[YES]** or **[FUNC] + [RIGHT]** | Enter the highlighted directory |
 | **[NO]** or **[FUNC] + [LEFT]** | Exit a directory / go up one level |
 | **Hold [NO]** | Return to the top of the directory structure |
@@ -355,10 +372,12 @@
 | Shortcut | Function |
 |----------|----------|
 | **[FUNC] + [YES]** (in trim screen) | Preview the sample |
+| **Hold [FUNC] + turn *DATA ENTRY* A / B** (in trim screen) | Snap start and end points to zero crossings *(NEW 1.5)* |
 | **[LEFT]** (in trim screen) | Toggle sample LOOP on/off |
 | **[UP]** (in trim screen) | Normalize the sample to 0 dB |
 | **[FUNC] + [NO]** (in trim screen) | Discard the sample |
 | **[SAMPLING] + [NO]** | Cancel an armed (threshold-triggered) recording |
+| **[FUNC] + [NO]** (in Auto Sampler) | Cancel an auto-sampling session that is running *(NEW 1.5)* |
 
 ---
 
@@ -369,6 +388,7 @@
 | **[PLAY]** | Start/pause/resume sequencer playback |
 | **[STOP]** | Stop playback |
 | **[STOP] + [STOP]** | Stop with short fade-out of all tracks and send effects |
+| **[STOP] + [PLAY]** | Restart playback *(NEW 1.5)* |
 
 ---
 
@@ -400,9 +420,10 @@
 |----------|----------|
 | **Hold [FUNC] while powering on** | Enter RESCUE MODE menu |
 | **[TRIG 1]** (in Rescue Mode) | Reset active project |
-| **[TRIG 2]** (in Rescue Mode) | Recovery OS upgrade |
+| **[TRIG 2]** (in Rescue Mode) | OS upgrade (load a recovery OS from the SD card) |
 | **[TRIG 3]** (in Rescue Mode) | Save diagnostics |
-| **[TRIG 4]** (in Rescue Mode) | Exit (reboot) |
+| **[TRIG 4]** (in Rescue Mode) | Repair internal storage *(NEW 1.5)* |
+| **[TRIG 5]** (in Rescue Mode) | Exit (reboot) |
 
 ---
 
@@ -415,10 +436,11 @@
 | **[NO]** | Cancel, deselect, go back one step, perform Undo action |
 | **[FUNC] + [NO]** (secondary) | Undo action |
 | **[FUNC] + [YES]** (secondary) | Redo action |
+| **[SETTINGS] + [NO]** | Start the screen saver *(NEW 1.5)* |
 | **Hold POWER then press [YES]** (or press POWER twice) | Turn off the device |
 | **Hold POWER button** (unresponsive device) | Force power off |
 | **[FUNC] + [TRIG]** (on NAMING pop-up) | Switch character layouts |
 
 ---
 
-*This reference covers all documented key combinations from the official Tonverk User Manual (OS 1.4.1). For complete parameter descriptions and machine-specific details, consult the full manual.*
+*This reference covers all documented key combinations from the official Tonverk User Manual (OS 1.5.0). For complete parameter descriptions and machine-specific details, consult the full manual.*

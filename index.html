@@ -210,10 +210,10 @@
                 Every shortcut for the Elektron Tonverk, organized and searchable.
             </p>
             <p class="text-sm text-gray-500 font-medium tracking-wide">
-                OS 1.4.1 &mdash; Extracted from the official Tonverk User Manual
+                OS 1.5.0 &mdash; Extracted from the official Tonverk User Manual
             </p>
             <p class="text-xs text-gray-600 font-light max-w-xl mt-4 leading-[1.6]">
-                <span class="text-gray-400 font-medium">New in OS 1.4:</span> Overbridge multi-channel USB audio, velocity and keytracking as mod sources, pattern transpose, preset search and filtering, FX1/FX2 slot swapping, and freely assignable MIDI channels per track &mdash; plus the new key combinations tagged <span class="new-badge" style="margin-left:0">NEW 1.4</span> throughout this reference.
+                <span class="text-gray-400 font-medium">New in OS 1.5:</span> Stretcher and Waveswarmer machines, four new FX (Channel EQ, Parametric EQ, Transient CTRL, Pulse Gate), Subtracks and Multi Player instrument editors, per-subtrack FX routing, a wavetable generator in the recorder, USB MIDI hosting, and unison with detune and pan spread &mdash; plus the new key combinations tagged <span class="new-badge" style="margin-left:0">NEW 1.5</span> throughout this reference. Shortcuts added in OS 1.4 keep their <span class="new-badge" style="margin-left:0">NEW 1.4</span> tag.
             </p>
         </div>
 
@@ -248,7 +248,7 @@
 
                         <!-- Copy/Paste/Clear: Trig -->
                         <div class="shortcut-category" data-category="copy-paste-clear">
-                            <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Trig &mdash; in <samp>Grid Recording</samp> and <samp>Live Recording</samp> mode</h3>
+                            <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Trig &mdash; in <samp>Grid Recording</samp> mode</h3>
                             <div class="shortcut-row"><div><kbd>TRIG</kbd> + <kbd>RECORD</kbd></div><div class="text-[#B8B8B8] text-sm">Copy the trig with its parameter locks</div></div>
                             <div class="shortcut-row"><div><kbd>TRIG</kbd> + <kbd>STOP</kbd></div><div class="text-[#B8B8B8] text-sm">Paste the copied trig</div></div>
                             <div class="shortcut-row"><div><kbd>TRIG</kbd> + <kbd>PLAY</kbd></div><div class="text-[#B8B8B8] text-sm">Clear all parameter locks on the trig</div></div>
@@ -320,7 +320,7 @@
                         <!-- Undo / Redo -->
                         <div class="shortcut-category" data-category="undo-redo">
                             <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Undo / Redo</h3>
-                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Undo paste/clear operations on patterns, track sequences, and sequencer pages</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Undo paste/clear operations on patterns, track sequences, sequencer pages, parameter pages, and track sounds</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>YES</kbd></div><div class="text-[#B8B8B8] text-sm">Redo a previously performed Undo operation</div></div>
                         </div>
 
@@ -353,9 +353,11 @@
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></div><div class="text-[#B8B8B8] text-sm">Move all trigs on the track a whole step left or right (in <samp>Grid Recording</samp>)</div></div>
                             <div class="shortcut-row"><div><kbd>TRIG</kbd> (hold) + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Micro Timing</samp> menu and set micro timing for that trig (in <samp>Grid Recording</samp>)</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD F#1</kbd></div><div class="text-[#B8B8B8] text-sm">Toggle the metronome on/off</div></div>
-                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD G#</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Quantize</samp> menu</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD G#1</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Quantize</samp> menu</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD A#1</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Scale</samp> menu</div></div>
                             <div class="shortcut-row"><div>Hold <kbd>FUNC</kbd> + turn <em>DATA ENTRY</em> knob E</div><div class="text-[#B8B8B8] text-sm">Change pattern length in even steps of 16</div></div>
+                            <div class="shortcut-row"><div><kbd>UP</kbd> / <kbd>DOWN</kbd> (in <samp>Page Setup</samp>)</div><div class="text-[#B8B8B8] text-sm">Change pattern length by 1 step <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>UP</kbd> / <kbd>DOWN</kbd> (in <samp>Page Setup</samp>)</div><div class="text-[#B8B8B8] text-sm">Change pattern length by 4 steps <span class="new-badge">NEW 1.5</span></div></div>
                         </div>
 
                         <!-- Sequencer Recording -->
@@ -371,6 +373,7 @@
                             <div class="shortcut-row"><div><kbd>PAGE</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Stop looping pages and resume playback of all pages</div></div>
                             <div class="shortcut-row"><div><kbd>PAGE</kbd></div><div class="text-[#B8B8B8] text-sm">Select the active pattern page (if more than 16 steps)</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>TRIG</kbd></div><div class="text-[#B8B8B8] text-sm">Add a lock trig (in <samp>Grid Recording</samp>)</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>TRIG</kbd> (on a note trig)</div><div class="text-[#B8B8B8] text-sm">Convert the note trig to a lock trig (<samp>Notes + P-Locks</samp> lane mode) <span class="new-badge">NEW 1.5</span></div></div>
                         </div>
 
                         <!-- Playback Control -->
@@ -379,6 +382,7 @@
                             <div class="shortcut-row"><div><kbd>PLAY</kbd></div><div class="text-[#B8B8B8] text-sm">Start / pause / resume sequencer playback</div></div>
                             <div class="shortcut-row"><div><kbd>STOP</kbd></div><div class="text-[#B8B8B8] text-sm">Stop playback</div></div>
                             <div class="shortcut-row"><div><kbd>STOP</kbd> + <kbd>STOP</kbd></div><div class="text-[#B8B8B8] text-sm">Stop with short fade-out of all tracks and send effects</div></div>
+                            <div class="shortcut-row"><div><kbd>STOP</kbd> + <kbd>PLAY</kbd></div><div class="text-[#B8B8B8] text-sm">Restart playback <span class="new-badge">NEW 1.5</span></div></div>
                         </div>
 
                         <!-- Fill Mode -->
@@ -488,7 +492,7 @@
                             <div class="shortcut-row"><div><kbd>+</kbd> / <kbd>-</kbd></div><div class="text-[#B8B8B8] text-sm">Transpose the Keyboard up/down in octaves</div></div>
                             <div class="shortcut-row"><div><kbd>+</kbd> + <kbd>-</kbd></div><div class="text-[#B8B8B8] text-sm">Reset the Keyboard transpose to 0</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>+</kbd> then use <kbd>KEYBOARD</kbd></div><div class="text-[#B8B8B8] text-sm">Transpose the current track's note trigs up/down to the selected key</div></div>
-                            <div class="shortcut-row"><div><kbd>TRK</kbd> + <kbd>+</kbd> / <kbd>-</kbd></div><div class="text-[#B8B8B8] text-sm">Transpose the current track up/down in semitones</div></div>
+                            <div class="shortcut-row"><div><kbd>TRK</kbd> + <kbd>+</kbd> / <kbd>-</kbd></div><div class="text-[#B8B8B8] text-sm">Transpose the current track up/down in semitones (not on tracks with a Subtracks machine)</div></div>
                             <div class="shortcut-row"><div><kbd>PTN</kbd> + <kbd>+</kbd> / <kbd>-</kbd></div><div class="text-[#B8B8B8] text-sm">Transpose all note trigs on all audio tracks in the pattern up/down in semitones <span class="new-badge">NEW 1.4</span></div></div>
                         </div>
 
@@ -499,7 +503,8 @@
                             <div class="shortcut-row"><div><kbd>SONG</kbd> + <kbd>TRIG 1-16</kbd></div><div class="text-[#B8B8B8] text-sm">Select a song and enter <samp>Song</samp> mode</div></div>
                             <div class="shortcut-row"><div><kbd>SONG</kbd> + <kbd>RIGHT</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Song Edit</samp> screen</div></div>
                             <div class="shortcut-row"><div><kbd>SONG</kbd> + <kbd>LEFT</kbd> (in <samp>Song</samp> mode)</div><div class="text-[#B8B8B8] text-sm">Loop the currently playing row; press again to stop looping</div></div>
-                            <div class="shortcut-row"><div><kbd>SONG</kbd> + <kbd>UP</kbd> / <kbd>DOWN</kbd> (in <samp>Song</samp> mode)</div><div class="text-[#B8B8B8] text-sm">Select a specific song row to jump to and play next</div></div>
+                            <div class="shortcut-row"><div><kbd>UP</kbd> / <kbd>DOWN</kbd> (in <samp>Song</samp> mode)</div><div class="text-[#B8B8B8] text-sm">Select a specific song row <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>YES</kbd> (in <samp>Song</samp> mode)</div><div class="text-[#B8B8B8] text-sm">Cue the selected row to play next <span class="new-badge">NEW 1.5</span></div></div>
                             <div class="shortcut-row"><div><kbd>STOP</kbd> + <kbd>STOP</kbd> (in <samp>Song</samp> mode)</div><div class="text-[#B8B8B8] text-sm">Move the playhead to the song's beginning</div></div>
                         </div>
 
@@ -508,7 +513,7 @@
                             <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Song Edit Screen</h3>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>RECORD</kbd></div><div class="text-[#B8B8B8] text-sm">Copy the selected row</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>STOP</kbd></div><div class="text-[#B8B8B8] text-sm">Paste a previously copied row to the selected row</div></div>
-                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>PLAY</kbd></div><div class="text-[#B8B8B8] text-sm">Reset the selected row's settings (default BPM, length, mute)</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>PLAY</kbd></div><div class="text-[#B8B8B8] text-sm">Reset the selected row to the song's BPM, length, and mute states</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>DOWN</kbd></div><div class="text-[#B8B8B8] text-sm">Add a new row below the selected row (copy of selected)</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>UP</kbd></div><div class="text-[#B8B8B8] text-sm">Delete the selected row</div></div>
                         </div>
@@ -596,6 +601,18 @@
                             <div class="shortcut-row"><div><kbd>RIGHT</kbd> (in <samp>Manage</samp>)</div><div class="text-[#B8B8B8] text-sm">Open the <samp>Preset Operations</samp> menu (edit tags, delete)</div></div>
                         </div>
 
+                        <!-- Instrument & FX Editors -->
+                        <div class="shortcut-category" data-category="instrument-editors">
+                            <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Instrument &amp; FX Editors</h3>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>SUBTRACKS</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Subtracks Instrument Editor</samp> for that subtrack <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>DOWN</kbd> (in <samp>Subtracks</samp> editor)</div><div class="text-[#B8B8B8] text-sm">Add a velocity layer (inside a layer: add another sample) <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>UP</kbd> (in <samp>Subtracks</samp> editor)</div><div class="text-[#B8B8B8] text-sm">Remove the selected velocity layer <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div>Hold <kbd>FUNC</kbd> + turn <em>DATA ENTRY</em> E&ndash;H (in <samp>Trim/Loop</samp> editor)</div><div class="text-[#B8B8B8] text-sm">Snap trim and loop points to zero crossings <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>YES</kbd> (in <samp>Trim/Loop</samp> editor)</div><div class="text-[#B8B8B8] text-sm">Toggle <samp>Follow Key</samp> so the keyboard previews the whole instrument <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>NO</kbd> twice (in <samp>Trim/Loop</samp> editor)</div><div class="text-[#B8B8B8] text-sm">Exit the <samp>Trim/Loop</samp> editor <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd> (in <samp>Pulse Gate</samp> edit)</div><div class="text-[#B8B8B8] text-sm">Rotate the gate pattern <span class="new-badge">NEW 1.5</span></div></div>
+                        </div>
+
                     </div>
                 </div>
             </div>
@@ -621,7 +638,6 @@
                         <div class="shortcut-category" data-category="sample-browser">
                             <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Sample Browser</h3>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>SAMPLING</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Sample browser</samp></div></div>
-                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>SUBTRACKS</kbd></div><div class="text-[#B8B8B8] text-sm">Open the <samp>Sample browser</samp> to load a sample to that subtrack</div></div>
                             <div class="shortcut-row"><div><kbd>YES</kbd> or <kbd>FUNC</kbd> + <kbd>RIGHT</kbd></div><div class="text-[#B8B8B8] text-sm">Enter the highlighted directory</div></div>
                             <div class="shortcut-row"><div><kbd>NO</kbd> or <kbd>FUNC</kbd> + <kbd>LEFT</kbd></div><div class="text-[#B8B8B8] text-sm">Exit a directory / go up one level</div></div>
                             <div class="shortcut-row"><div>Hold <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Return to the top of the directory structure</div></div>
@@ -633,18 +649,20 @@
                         <div class="shortcut-category" data-category="sampling-recorder">
                             <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Sampling (Recorder)</h3>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>YES</kbd> (in <samp>Trim</samp> screen)</div><div class="text-[#B8B8B8] text-sm">Preview the sample</div></div>
+                            <div class="shortcut-row"><div>Hold <kbd>FUNC</kbd> + turn <em>DATA ENTRY</em> A / B (in <samp>Trim</samp> screen)</div><div class="text-[#B8B8B8] text-sm">Snap start and end points to zero crossings <span class="new-badge">NEW 1.5</span></div></div>
                             <div class="shortcut-row"><div><kbd>LEFT</kbd> (in <samp>Trim</samp> screen)</div><div class="text-[#B8B8B8] text-sm">Toggle sample Loop on/off</div></div>
                             <div class="shortcut-row"><div><kbd>UP</kbd> (in <samp>Trim</samp> screen)</div><div class="text-[#B8B8B8] text-sm">Normalize the sample to 0 dB</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>NO</kbd> (in <samp>Trim</samp> screen)</div><div class="text-[#B8B8B8] text-sm">Discard the sample</div></div>
                             <div class="shortcut-row"><div><kbd>SAMPLING</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Cancel an armed (threshold-triggered) recording</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>NO</kbd> (in <samp>Auto Sampler</samp>)</div><div class="text-[#B8B8B8] text-sm">Cancel an auto-sampling session that is running <span class="new-badge">NEW 1.5</span></div></div>
                         </div>
 
                         <!-- Saving & Reloading -->
                         <div class="shortcut-category" data-category="saving-reloading">
                             <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Saving & Reloading</h3>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>SETTINGS</kbd></div><div class="text-[#B8B8B8] text-sm">Save the active project</div></div>
-                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD D#</kbd></div><div class="text-[#B8B8B8] text-sm">Temporarily memorize (save) the active pattern</div></div>
-                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD C#</kbd></div><div class="text-[#B8B8B8] text-sm">Recall (reload) the active pattern from its temporarily saved state</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD D#1</kbd></div><div class="text-[#B8B8B8] text-sm">Temporarily memorize (save) the active pattern; each pattern keeps its own snapshot</div></div>
+                            <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>KEYBOARD C#1</kbd></div><div class="text-[#B8B8B8] text-sm">Recall (reload) the active pattern from its temporarily saved state</div></div>
                             <div class="shortcut-row"><div><kbd>PARAMETER PAGE</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Recall (reload) that parameter page from its last memorized state <span class="new-badge">NEW 1.4</span></div></div>
                         </div>
 
@@ -697,9 +715,10 @@
                             <h3 class="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-3">Rescue Mode</h3>
                             <div class="shortcut-row"><div>Hold <kbd>FUNC</kbd> while powering on</div><div class="text-[#B8B8B8] text-sm">Enter <samp>Rescue Mode</samp> menu</div></div>
                             <div class="shortcut-row"><div><kbd>TRIG 1</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">Reset active project</div></div>
-                            <div class="shortcut-row"><div><kbd>TRIG 2</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">Recovery OS upgrade</div></div>
+                            <div class="shortcut-row"><div><kbd>TRIG 2</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">OS upgrade (load a recovery OS from the SD card)</div></div>
                             <div class="shortcut-row"><div><kbd>TRIG 3</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">Save diagnostics</div></div>
-                            <div class="shortcut-row"><div><kbd>TRIG 4</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">Exit (reboot)</div></div>
+                            <div class="shortcut-row"><div><kbd>TRIG 4</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">Repair internal storage <span class="new-badge">NEW 1.5</span></div></div>
+                            <div class="shortcut-row"><div><kbd>TRIG 5</kbd> (in <samp>Rescue Mode</samp>)</div><div class="text-[#B8B8B8] text-sm">Exit (reboot)</div></div>
                         </div>
 
                         <!-- Routing -->
@@ -718,6 +737,7 @@
                             <div class="shortcut-row"><div><kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Cancel, deselect, go back one step, perform Undo action</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Undo action</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>YES</kbd></div><div class="text-[#B8B8B8] text-sm">Redo action</div></div>
+                            <div class="shortcut-row"><div><kbd>SETTINGS</kbd> + <kbd>NO</kbd></div><div class="text-[#B8B8B8] text-sm">Start the screen saver <span class="new-badge">NEW 1.5</span></div></div>
                             <div class="shortcut-row"><div>Hold <kbd>POWER</kbd> then press <kbd>YES</kbd></div><div class="text-[#B8B8B8] text-sm">Turn off the device</div></div>
                             <div class="shortcut-row"><div>Hold <kbd>POWER</kbd> button (unresponsive)</div><div class="text-[#B8B8B8] text-sm">Force power off</div></div>
                             <div class="shortcut-row"><div><kbd>FUNC</kbd> + <kbd>TRIG</kbd> (on <samp>Naming</samp> pop-up)</div><div class="text-[#B8B8B8] text-sm">Switch character layouts (in <samp>Pop-up Naming</samp>)</div></div>
@@ -737,7 +757,7 @@
                 <span class="text-sm font-semibold tracking-widest uppercase text-white">TONVERK.WORLD</span>
                 <span class="text-sm text-gray-500 ml-3">Shortcuts Reference</span>
             </div>
-            <p class="text-xs text-gray-600">OS 1.4.1 &mdash; Extracted from the official Elektron Tonverk User Manual</p>
+            <p class="text-xs text-gray-600">OS 1.5.0 &mdash; Extracted from the official Elektron Tonverk User Manual</p>
         </div>
     </footer>
 
@@ -749,7 +769,7 @@
             { id: 'sequencer', label: 'Sequencer', subs: ['Sequencer Settings', 'Sequencer Recording', 'Playback Control', 'Fill Mode'] },
             { id: 'tracks', label: 'Tracks & Patterns', subs: ['Track / Subtrack / Pattern / Bank Select', 'Pattern Selection', 'Mutes', 'Transition Mode'] },
             { id: 'performance', label: 'Performance', subs: ['Perform Mode', 'Arpeggiator', 'Transpose', 'Song Mode', 'Song Edit Screen'] },
-            { id: 'sound', label: 'Sound Design', subs: ['Parameter Editing', 'Preview', 'Menu Access', 'Preset Browser'] },
+            { id: 'sound', label: 'Sound Design', subs: ['Parameter Editing', 'Preview', 'Menu Access', 'Preset Browser', 'Instrument & FX Editors'] },
             { id: 'sampling', label: 'Sampling', subs: ['Sample Browser', 'Sampling (Recorder)', 'Saving & Reloading'] },
             { id: 'system', label: 'System', subs: ['Naming Screen', 'Keyboard Secondary Functions', 'Rescue Mode', 'Routing', 'Miscellaneous'] }
         ];
